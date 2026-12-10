@@ -1,1 +1,2 @@
+docker pull foxhui/webai-2api:latest
 foxhui/webai-2api:sha-84729fb
